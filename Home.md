@@ -24,3 +24,14 @@
 
 # 5- Condições
 https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(1).kt
+
+# 6- 
+
+
+# 7- 
+
+
+# 8-
+
+
+# 9- 
