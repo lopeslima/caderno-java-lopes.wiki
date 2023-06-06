@@ -38,4 +38,4 @@ https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(1).kt
 https://github.com/lopeslima/caderno-java-lopes/blob/main/variaveisboleana.k
 
 # 10- 
-
+https://github.com/lopeslima/caderno-java-lopes/blob/main/funcoesk.2
