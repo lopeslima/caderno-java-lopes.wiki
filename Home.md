@@ -26,7 +26,6 @@
 https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(1).kt
 
 # 6- 
-https://docs.google.com/document/d/1YB8QE6dnlMiRuBdojZ4NNufEL62UF_G7VqBMnFhgRF0/edit?usp=sharing
 
 
 # 7- 
