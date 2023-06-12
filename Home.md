@@ -39,3 +39,6 @@ https://github.com/lopeslima/caderno-java-lopes/blob/main/variaveisboleana.k
 
 # 10- 
 https://github.com/lopeslima/caderno-java-lopes/blob/main/funcoesk.2
+
+# 11-
+https://github.com/lopeslima/caderno-java-lopes/blob/main/funcoes3k.kt
