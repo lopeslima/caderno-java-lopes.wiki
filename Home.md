@@ -37,8 +37,8 @@ https://github.com/lopeslima/caderno-java-lopes/blob/main/main%20(1).kt
 # 9- Variáveis Booleana Kotlin
 https://github.com/lopeslima/caderno-java-lopes/blob/main/variaveisboleana.k
 
-# 10- 
+# 10- Funções Kotlin
 https://github.com/lopeslima/caderno-java-lopes/blob/main/funcoesk.2
 
-# 11-
+# 11- Funções Kotlin (passando parâmetros e retornando
 https://github.com/lopeslima/caderno-java-lopes/blob/main/funcoes3k.kt
